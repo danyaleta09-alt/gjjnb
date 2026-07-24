@@ -289,7 +289,7 @@ private fun HabitRootScreen(
                 modifier = Modifier
                     .screenHPad()
                     .onGloballyPositioned { rowWidthPx = it.size.width },
-                contentPadding = PaddingValues(vertical = 2.dp),
+                contentPadding = PaddingValues(vertical = 4.dp),
             ) {
                 SettingsRow(
                     icon = "target-bold-duotone",
@@ -1061,7 +1061,7 @@ private fun HabitGoalSubScreen(draft: HabitDraft, onDraft: (HabitDraft) -> Unit,
             SectionLabel("ПЕРИОД", topPad = 18.dp)
             SettingsCard(
                 modifier = Modifier.screenHPad(),
-                contentPadding = PaddingValues(vertical = 2.dp),
+                contentPadding = PaddingValues(vertical = 4.dp),
             ) {
                 // Soft accent-tinted tiles instead of the saturated
                 // lemon / sky from the previous iteration — those felt
@@ -1231,7 +1231,7 @@ private fun HabitReminderSubScreen(draft: HabitDraft, onDraft: (HabitDraft) -> U
             SectionLabel("УВЕДОМЛЕНИЕ", topPad = 22.dp)
             SettingsCard(
                 modifier = Modifier.screenHPad(),
-                contentPadding = PaddingValues(vertical = 2.dp),
+                contentPadding = PaddingValues(vertical = 4.dp),
             ) {
                 SettingsRow(
                     icon = "bell-bing-bold-duotone",

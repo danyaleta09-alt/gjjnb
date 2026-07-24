@@ -141,7 +141,7 @@ private fun AppearanceRoot(onBack: () -> Unit, onAnimation: () -> Unit) {
             )
             SettingsCard(
                 modifier = Modifier.screenHPad(),
-                contentPadding = PaddingValues(vertical = 2.dp),
+                contentPadding = PaddingValues(vertical = 4.dp),
             ) {
                 SettingsRow(
                     icon = "moon-bold",
@@ -187,7 +187,7 @@ private fun AppearanceRoot(onBack: () -> Unit, onAnimation: () -> Unit) {
             )
             SettingsCard(
                 modifier = Modifier.screenHPad(),
-                contentPadding = PaddingValues(vertical = 2.dp),
+                contentPadding = PaddingValues(vertical = 4.dp),
             ) {
                 SettingsRow(
                     icon = "magic-stick-3-bold-duotone",
@@ -349,7 +349,7 @@ private fun AnimationSettingsScreen(onBack: () -> Unit) {
             )
             SettingsCard(
                 modifier = Modifier.screenHPad(),
-                contentPadding = PaddingValues(vertical = 2.dp),
+                contentPadding = PaddingValues(vertical = 4.dp),
             ) {
                 SettingsRow(
                     icon = "arrow-left-bold",

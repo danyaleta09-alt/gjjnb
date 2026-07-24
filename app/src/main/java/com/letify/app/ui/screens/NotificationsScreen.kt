@@ -52,7 +52,7 @@ fun NotificationsScreen(onBack: () -> Unit) {
 
             SettingsCard(
                 modifier = Modifier.screenHPad(),
-                contentPadding = PaddingValues(vertical = 2.dp),
+                contentPadding = PaddingValues(vertical = 4.dp),
             ) {
                 SettingsRow(
                     icon = "sun-bold",

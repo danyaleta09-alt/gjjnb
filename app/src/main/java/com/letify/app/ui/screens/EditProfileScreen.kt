@@ -56,7 +56,7 @@ fun EditProfileScreen(onBack: () -> Unit) {
         ) {
             Box(
                 Modifier
-                    .size(92.dp)
+                    .size(108.dp)
                     .background(Letify.colors.accentSoft, RoundedCornerShape(999.dp)),
                 contentAlignment = Alignment.Center,
             ) {

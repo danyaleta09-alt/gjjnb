@@ -57,7 +57,7 @@ fun WizardPreviewTile(icon: String, color: Color, title: String, meta: String) {
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .background(Letify.colors.container, RoundedCornerShape(14.dp))
+            .background(Letify.colors.container, RoundedCornerShape(22.dp))
             .padding(vertical = 18.dp, horizontal = 18.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(8.dp),

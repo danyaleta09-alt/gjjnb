@@ -312,7 +312,7 @@ private fun TaskRootScreen(
                 modifier = Modifier
                     .screenHPad()
                     .onGloballyPositioned { rowWidthPx = it.size.width },
-                contentPadding = PaddingValues(vertical = 2.dp),
+                contentPadding = PaddingValues(vertical = 4.dp),
             ) {
                 SettingsRow(
                     icon = "clock-circle-bold-duotone",
@@ -1001,7 +1001,7 @@ private fun TaskReminderSubScreen(draft: TaskDraft, onDraft: (TaskDraft) -> Unit
             TaskSectionLabel("УВЕДОМЛЕНИЕ", topPad = 22.dp)
             SettingsCard(
                 modifier = Modifier.screenHPad(),
-                contentPadding = PaddingValues(vertical = 2.dp),
+                contentPadding = PaddingValues(vertical = 4.dp),
             ) {
                 SettingsRow(
                     icon = "bell-bing-bold-duotone",

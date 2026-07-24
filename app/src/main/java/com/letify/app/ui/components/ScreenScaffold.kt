@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.dp
  * The scaffold itself has NO horizontal padding so horizontal scrollers and
  * "bleed" content can extend past the screen edges and back.
  */
-val ScreenHorizontalPadding: Dp = 16.dp
+val ScreenHorizontalPadding: Dp = 18.dp
 
 val LocalScreenHPad = staticCompositionLocalOf { ScreenHorizontalPadding }
 

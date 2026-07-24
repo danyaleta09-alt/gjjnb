@@ -50,7 +50,7 @@ fun SettingsRow(
     val rowModifier = Modifier
         .fillMaxWidth()
         .let { if (onClick != null) it.noFeedbackClick(onClick = onClick) else it }
-        .padding(horizontal = 10.dp, vertical = 5.dp)
+        .padding(horizontal = 12.dp, vertical = 9.dp)
     Row(rowModifier, verticalAlignment = Alignment.CenterVertically) {
         // Telegram-style tile, 1:1 with the approved prototype: a vivid base
         // with a subtle vertical sheen (top +42% white → base → bottom −13%)
@@ -61,10 +61,10 @@ fun SettingsRow(
         // more saturated colour instead of looking washed-out at the top.
         val tileTop = lerp(iconTile, Color.White, 0.18f)
         val tileBottom = lerp(iconTile, Color.Black, 0.13f)
-        val tileShape = RoundedCornerShape(9.dp)
+        val tileShape = RoundedCornerShape(11.dp)
         Box(
             Modifier
-                .size(28.dp)
+                .size(31.dp)
                 .clip(tileShape)
                 .background(
                     Brush.verticalGradient(
@@ -87,9 +87,9 @@ fun SettingsRow(
                 ),
             contentAlignment = Alignment.Center,
         ) {
-            SolarIcon(name = icon, tint = iconTint, size = 18.dp)
+            SolarIcon(name = icon, tint = iconTint, size = 20.dp)
         }
-        Box(Modifier.width(12.dp))
+        Box(Modifier.width(14.dp))
         Text(
             title,
             color = Letify.colors.text,
@@ -119,7 +119,7 @@ fun SettingsRow(
             SolarIcon(
                 name = "alt-arrow-right-outline",
                 tint = Letify.colors.muted,
-                size = 16.dp,
+                size = 20.dp,
             )
         }
     }
@@ -130,7 +130,7 @@ fun SettingsRow(
  * the row text (i.e. starts after the icon tile).
  */
 @Composable
-fun SettingsRowDivider(insetStart: Dp = 50.dp) {
+fun SettingsRowDivider(insetStart: Dp = 56.dp) {
     // Dividers are permanently disabled across the whole app — settings rows
     // always sit flush with no grey separator line. Kept as a no-op so existing
     // call sites stay valid.
@@ -140,13 +140,13 @@ fun SettingsRowDivider(insetStart: Dp = 50.dp) {
 @Composable
 fun SettingsCard(
     modifier: Modifier = Modifier,
-    contentPadding: PaddingValues = PaddingValues(vertical = 2.dp),
+    contentPadding: PaddingValues = PaddingValues(vertical = 4.dp),
     content: @Composable () -> Unit,
 ) {
     Box(
         modifier
             .fillMaxWidth()
-            .background(Letify.colors.container, Letify.shapes.Card)
+            .background(Letify.colors.container, RoundedCornerShape(22.dp))
             .padding(contentPadding),
     ) {
         Column { content() }
@@ -168,19 +168,11 @@ fun SettingsHeader(
     Row(
         Modifier
             .fillMaxWidth()
-            .padding(start = 2.dp, end = 6.dp, top = 2.dp, bottom = 4.dp),
+            .padding(start = 4.dp, end = 8.dp, top = 4.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        NoFeedbackButton(onClick = onBack, modifier = Modifier.size(40.dp)) {
-            Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-                SolarIcon(
-                    name = "alt-arrow-left-outline",
-                    tint = Letify.colors.text,
-                    size = 22.dp,
-                )
-            }
-        }
-        Box(Modifier.width(2.dp))
+        BackButton(onClick = onBack, tint = Letify.colors.text, glyphSize = 24.dp)
+        Box(Modifier.width(4.dp))
         Text(
             title,
             color = Letify.colors.text,
@@ -204,10 +196,10 @@ fun HeaderCheckButton(enabled: Boolean = true, onClick: () -> Unit) {
     NoFeedbackButton(
         onClick = onClick,
         enabled = enabled,
-        modifier = Modifier.size(40.dp),
+        modifier = Modifier.size(44.dp),
     ) {
         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            SolarIcon(name = "check-bold", tint = tint, size = 22.dp)
+            SolarIcon(name = "check-bold", tint = tint, size = 26.dp)
         }
     }
 }

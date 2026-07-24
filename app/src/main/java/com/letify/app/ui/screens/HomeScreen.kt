@@ -156,12 +156,12 @@ fun HomeScreen(
         }
 
         // Progress carousel — fixed height, no parent scroll
-        Box(Modifier.fillMaxWidth().height(232.dp)) {
+        Box(Modifier.fillMaxWidth().height(212.dp)) {
             HorizontalPager(state = pagerState, modifier = Modifier.fillMaxSize()) { page ->
                 Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                     if (page == 0) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            DayRing(overall, 184.dp)
+                            DayRing(overall, 166.dp)
                             Spacer(Modifier.height(14.dp))
                             Text("прогресс за день", color = Letify.colors.muted, style = Letify.typography.bodySmall)
                         }
@@ -401,14 +401,14 @@ private fun DayRing(progress: Float, size: Dp) {
     val p = progress.coerceIn(0f, 1f)
     Box(Modifier.size(size), contentAlignment = Alignment.Center) {
         Canvas(Modifier.size(size)) {
-            val sw = 13.dp.toPx()
+            val sw = 11.dp.toPx()
             val inset = sw / 2f
             val arc = Size(this.size.width - sw, this.size.height - sw)
             val origin = Offset(inset, inset)
             drawArc(track, -90f, 360f, false, origin, arc, style = Stroke(sw, cap = StrokeCap.Round))
             drawArc(accent, -90f, 360f * p, false, origin, arc, style = Stroke(sw, cap = StrokeCap.Round))
         }
-        Text("${(p * 100).toInt()}%", color = Letify.colors.text, style = Letify.typography.displayLarge, fontSize = 42.sp)
+        Text("${(p * 100).toInt()}%", color = Letify.colors.text, style = Letify.typography.displayLarge, fontSize = 33.sp)
     }
 }
 

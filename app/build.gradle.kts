@@ -12,8 +12,8 @@ android {
         applicationId = "com.letify.app"
         minSdk = 26
         targetSdk = 34
-        versionCode = 202
-        versionName = "r202-compact-profile"
+        versionCode = 200
+        versionName = "r200-no-navbar"
         vectorDrawables { useSupportLibrary = true }
     }
 

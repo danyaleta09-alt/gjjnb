@@ -85,18 +85,14 @@ fun ProfileScreen(
         // Was two separate full-width rows stacked on top of each other,
         // which doubled the header's height and squeezed everything below it.
         Row(
-            Modifier.fillMaxWidth().screenHPad().padding(top = 2.dp, bottom = 2.dp),
+            Modifier.fillMaxWidth().screenHPad().padding(top = 6.dp, bottom = 6.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            NoFeedbackButton(onClick = onBack, modifier = Modifier.size(40.dp)) {
-                Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-                    SolarIcon(name = "alt-arrow-left-outline", tint = Letify.colors.text, size = 22.dp)
-                }
-            }
+            BackButton(onClick = onBack, tint = Letify.colors.text)
             Box(Modifier.weight(1f))
-            NoFeedbackButton(onClick = onEditProfile, modifier = Modifier.size(40.dp)) {
+            NoFeedbackButton(onClick = onEditProfile, modifier = Modifier.size(44.dp)) {
                 Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-                    SolarIcon(name = "pen-outline", tint = Letify.colors.text, size = 20.dp)
+                    SolarIcon(name = "pen-outline", tint = Letify.colors.text, size = 24.dp)
                 }
             }
         }
@@ -115,15 +111,15 @@ fun ProfileScreen(
                 state.fetchTelegramPhoto(tgUser.id)
             }
         }
-        Box(Modifier.fillMaxWidth().padding(top = 4.dp), contentAlignment = Alignment.Center) {
+        Box(Modifier.fillMaxWidth().padding(top = 2.dp), contentAlignment = Alignment.Center) {
             Box(
                 Modifier
-                    .size(92.dp)
+                    .size(108.dp)
                     .clip(CircleShape)
                     .background(Letify.colors.accentSoft, CircleShape),
                 contentAlignment = Alignment.Center,
             ) {
-                SolarIcon(name = "user-outline", tint = Letify.colors.accent, size = 46.dp)
+                SolarIcon(name = "user-outline", tint = Letify.colors.accent, size = 56.dp)
                 if (!photoUrl.isNullOrBlank()) {
                     AsyncImage(
                         model = ImageRequest.Builder(context)
@@ -141,14 +137,14 @@ fun ProfileScreen(
 
         // Name + subtitle. `userName` is the single source of truth shared
         // between Telegram bind, profile editor and this header.
-        Box(Modifier.fillMaxWidth().padding(top = 14.dp), contentAlignment = Alignment.Center) {
+        Box(Modifier.fillMaxWidth().padding(top = 10.dp), contentAlignment = Alignment.Center) {
             Text(
                 state.userName,
                 color = Letify.colors.text,
                 style = Letify.typography.headlineLarge,
             )
         }
-        Box(Modifier.fillMaxWidth().padding(top = 4.dp, bottom = 16.dp), contentAlignment = Alignment.Center) {
+        Box(Modifier.fillMaxWidth().padding(top = 2.dp, bottom = 10.dp), contentAlignment = Alignment.Center) {
             Text(
                 "${state.age} лет · ${state.gender.title}",
                 color = Letify.colors.muted,
@@ -171,7 +167,7 @@ fun ProfileScreen(
         ) {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 GoalProgressBar(progress = breakdown.overall, modifier = Modifier.fillMaxWidth())
-                Box(Modifier.height(12.dp))
+                Box(Modifier.height(10.dp))
                 Text(
                     buildAnnotatedString {
                         withStyle(SpanStyle(color = Letify.colors.muted)) {
@@ -200,7 +196,7 @@ fun ProfileScreen(
             Modifier
                 .fillMaxWidth()
                 .screenHPad()
-                .padding(top = 20.dp, bottom = 22.dp),
+                .padding(top = 16.dp, bottom = 18.dp),
             horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             QuickAction(
@@ -226,7 +222,7 @@ fun ProfileScreen(
         // ── Settings list ────────────────────────────────────────────────
         SettingsCard(
             modifier = Modifier.screenHPad(),
-            contentPadding = PaddingValues(vertical = 2.dp),
+            contentPadding = PaddingValues(vertical = 4.dp),
         ) {
             SettingsRow(
                 icon = "target-bold",
@@ -257,10 +253,10 @@ fun ProfileScreen(
             )
         }
 
-        Box(Modifier.height(10.dp))
+        Box(Modifier.height(18.dp))
         SettingsCard(
             modifier = Modifier.screenHPad(),
-            contentPadding = PaddingValues(vertical = 2.dp),
+            contentPadding = PaddingValues(vertical = 4.dp),
         ) {
             SettingsRow(
                 icon = "menu-dots-bold",
@@ -300,9 +296,9 @@ private fun QuickAction(
     Box(
         modifier
             .scale(scale)
-            .height(52.dp)
-            .clip(RoundedCornerShape(14.dp))
-            .background(Letify.colors.container, RoundedCornerShape(14.dp))
+            .height(64.dp)
+            .clip(RoundedCornerShape(22.dp))
+            .background(Letify.colors.container, RoundedCornerShape(22.dp))
             .clickable(
                 interactionSource = interaction,
                 indication = null,
@@ -311,8 +307,8 @@ private fun QuickAction(
         contentAlignment = Alignment.Center,
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            SolarIcon(name = icon, tint = Letify.colors.accent, size = 20.dp)
-            Box(Modifier.height(3.dp))
+            SolarIcon(name = icon, tint = Letify.colors.accent, size = 24.dp)
+            Box(Modifier.height(4.dp))
             Text(
                 label,
                 color = Letify.colors.muted,

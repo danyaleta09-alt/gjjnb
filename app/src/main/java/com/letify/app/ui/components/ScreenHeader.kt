@@ -20,7 +20,7 @@ import com.letify.app.ui.theme.Letify
 fun ScreenHeader(
     title: String,
     subtitle: String? = null,
-    leadingIcon: String? = null,
+    showBack: Boolean = false,
     onLeadingClick: () -> Unit = {},
     trailingIcon: String? = null,
     trailingAccent: Boolean = false,
@@ -28,7 +28,7 @@ fun ScreenHeader(
     onTrailingClick: () -> Unit = {},
 ) {
     // Title (and optional subtitle above it) sit dead-centre in a Box;
-    // leading / trailing icons float on the edges so they don't push the
+    // the trailing icon floats on the right edge so it doesn't push the
     // title off-centre. Matches the centred title style the user asked for.
     Box(
         Modifier
@@ -51,16 +51,9 @@ fun ScreenHeader(
                 style = Letify.typography.displayMedium,
             )
         }
-        if (leadingIcon != null) {
+        if (showBack) {
             Box(modifier = Modifier.align(Alignment.CenterStart)) {
-                IconButtonRound(
-                    icon = leadingIcon,
-                    accent = false,
-                    ghost = true,
-                    size = 44.dp,
-                    iconSize = 22.dp,
-                    onClick = onLeadingClick,
-                )
+                BackButton(onClick = onLeadingClick, tint = Letify.colors.text, glyphSize = 22.dp, tapSize = 40.dp)
             }
         }
         if (trailingIcon != null) {

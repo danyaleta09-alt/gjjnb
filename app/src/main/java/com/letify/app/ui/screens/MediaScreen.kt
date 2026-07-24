@@ -154,15 +154,7 @@ fun MediaScreen(
                     .padding(start = 4.dp, end = 8.dp, top = 4.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                NoFeedbackButton(onClick = onBack, modifier = Modifier.size(44.dp)) {
-                    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                        SolarIcon(
-                            name = "alt-arrow-left-outline",
-                            tint = Letify.colors.text,
-                            size = 22.dp,
-                        )
-                    }
-                }
+                BackButton(onClick = onBack, tint = Letify.colors.text, glyphSize = 24.dp)
                 Text(
                     "Моменты",
                     color = Letify.colors.text,

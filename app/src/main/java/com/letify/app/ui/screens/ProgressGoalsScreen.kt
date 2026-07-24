@@ -426,8 +426,8 @@ private fun MetricRowContent(
     Row(
         Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(14.dp))
-            .background(Letify.colors.container, RoundedCornerShape(14.dp))
+            .clip(RoundedCornerShape(22.dp))
+            .background(Letify.colors.container, RoundedCornerShape(22.dp))
             .padding(16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -654,8 +654,8 @@ private fun WeightSection(
         Modifier
             .fillMaxWidth()
             .screenHPad()
-            .clip(RoundedCornerShape(14.dp))
-            .background(Letify.colors.container, RoundedCornerShape(14.dp))
+            .clip(RoundedCornerShape(22.dp))
+            .background(Letify.colors.container, RoundedCornerShape(22.dp))
             .padding(horizontal = 16.dp, vertical = 12.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -779,8 +779,8 @@ private fun SleepSection(
         Modifier
             .fillMaxWidth()
             .screenHPad()
-            .clip(RoundedCornerShape(14.dp))
-            .background(Letify.colors.container, RoundedCornerShape(14.dp))
+            .clip(RoundedCornerShape(22.dp))
+            .background(Letify.colors.container, RoundedCornerShape(22.dp))
             .padding(horizontal = 16.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -839,8 +839,8 @@ private fun StepsSection() {
         Modifier
             .fillMaxWidth()
             .screenHPad()
-            .clip(RoundedCornerShape(14.dp))
-            .background(LetifyColors.Mint.copy(alpha = 0.12f), RoundedCornerShape(14.dp))
+            .clip(RoundedCornerShape(22.dp))
+            .background(LetifyColors.Mint.copy(alpha = 0.12f), RoundedCornerShape(22.dp))
             .padding(16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {

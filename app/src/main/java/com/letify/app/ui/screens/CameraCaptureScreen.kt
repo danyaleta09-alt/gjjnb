@@ -751,7 +751,7 @@ fun CameraCaptureScreen(
                         .background(Color.Black.copy(alpha = 0.4f), CircleShape),
                     contentAlignment = Alignment.Center,
                 ) {
-                    SolarIcon(name = "alt-arrow-left-outline", tint = Color.White, size = 20.dp)
+                    BackChevron(tint = Color.White, size = 18.dp)
                 }
             }
 

@@ -84,7 +84,7 @@ fun NutritionScreen(
         pinnedHeader = {
             ScreenHeader(
                 title = "питание",
-                leadingIcon = if (onBack != null) "alt-arrow-left-outline" else null,
+                showBack = onBack != null,
                 onLeadingClick = onBack ?: {},
                 trailingIcon = "add-bold",
                 trailingAccent = true,

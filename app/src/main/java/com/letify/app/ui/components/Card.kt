@@ -14,7 +14,7 @@ import com.letify.app.ui.theme.Letify
 @Composable
 fun WCard(
     modifier: Modifier = Modifier,
-    contentPadding: PaddingValues = PaddingValues(14.dp),
+    contentPadding: PaddingValues = PaddingValues(18.dp),
     shape: RoundedCornerShape = Letify.shapes.Card,
     content: @Composable () -> Unit,
 ) {

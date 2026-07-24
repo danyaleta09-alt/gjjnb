@@ -533,7 +533,7 @@ private fun HelpCard() {
     Box(
         Modifier
             .fillMaxWidth()
-            .background(Letify.colors.container, RoundedCornerShape(14.dp))
+            .background(Letify.colors.container, RoundedCornerShape(22.dp))
             .padding(horizontal = 18.dp, vertical = 16.dp),
     ) {
         Column {

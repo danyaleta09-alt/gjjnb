@@ -33,7 +33,6 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
-import com.letify.app.ui.icons.SolarIcon
 import com.letify.app.ui.theme.Letify
 
 /**
@@ -111,15 +110,7 @@ fun WizardScaffold(
                             .padding(top = 4.dp, bottom = 6.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        NoFeedbackButton(onClick = onBack, modifier = Modifier.size(44.dp)) {
-                            Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-                                SolarIcon(
-                                    name = "alt-arrow-left-outline",
-                                    tint = Letify.colors.text,
-                                    size = 22.dp,
-                                )
-                            }
-                        }
+                        BackButton(onClick = onBack, tint = Letify.colors.text, glyphSize = 24.dp)
                         Box(Modifier.width(4.dp))
                         Text(
                             text = title,

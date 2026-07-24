@@ -690,12 +690,12 @@ fun PlanScreen(
                 style = Letify.typography.displayMedium,
             )
             // Back to home (navbar removed)
-            NoFeedbackButton(
+            BackButton(
                 onClick = onBack,
+                tint = Letify.colors.text,
+                glyphSize = 24.dp,
                 modifier = Modifier.align(Alignment.CenterStart),
-            ) {
-                Text("←", color = Letify.colors.text, style = Letify.typography.titleLarge)
-            }
+            )
         }
 
         // ------------- LAYER 4 : long-press context menu (peek) ---------------
